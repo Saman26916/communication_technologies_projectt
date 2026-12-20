@@ -7,4 +7,6 @@ Communication technology—often grouped with computing as information and commu
 • Agriculture: Weather forecasting, pest and disease alerts, live market pricing, and automated or sensor-driven farm equipment.
 • Transport & Logistics: Digital ticketing, ride-hailing apps, GPS/GIS routing, fleet telemetry, and connected or automated vehicles.
 • Workplace & Everyday Collaboration: Messaging, video conferencing, shared calendars, co-edited documents, wearable alerts, and smart speakers.
-• Defense & Space: Encrypted command networks, real-time surveillance, cyber defense, and deep-space telemetry/control
+• Defense & Space: Encrypted command networks, real-time surveillance, cyber defense, and deep-space
+• Hardware & Smart Devices: PCs, smartphones, sensors, IoT endpoints, and networking gear.
+• Software & Cloud: Operating systems, databases, productivity apps, web services, and AI/ML models. telemetry/control
