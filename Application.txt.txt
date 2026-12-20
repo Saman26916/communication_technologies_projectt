@@ -1,0 +1,10 @@
+Communication technology—often grouped with computing as information and communication technology (ICT)—powers how people, businesses, and machines share data across nearly every sector. Its main applications include:
+• Education: E-learning, virtual classrooms, learning management systems (LMS), blended/distance learning, e-books, and live webcasts.
+• Healthcare: Telemedicine, electronic health records, remote monitoring, connected diagnostic gear (like MRI, CT, ECG, and EEG systems), and health informatics.
+• Business & E-Commerce: Online storefronts, digital marketing, supply chain tracking, e-recruitment, and cloud collaboration tools.
+• Banking & Finance: 24/7 mobile and online banking, instant transfers, digital bill payments, automated trading, and electronic statements.
+• E-Governance & Public Safety: Digital citizen portals, online payroll/benefits, criminal databases, traffic control, and emergency dispatch systems.
+• Agriculture: Weather forecasting, pest and disease alerts, live market pricing, and automated or sensor-driven farm equipment.
+• Transport & Logistics: Digital ticketing, ride-hailing apps, GPS/GIS routing, fleet telemetry, and connected or automated vehicles.
+• Workplace & Everyday Collaboration: Messaging, video conferencing, shared calendars, co-edited documents, wearable alerts, and smart speakers.
+• Defense & Space: Encrypted command networks, real-time surveillance, cyber defense, and deep-space telemetry/control
